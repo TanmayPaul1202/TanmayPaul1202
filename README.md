@@ -60,14 +60,14 @@ I enjoy building digital experiences through clean code, thoughtful design, and 
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark"
+    src="https://github-readme-stats.vercel.app/api?username=TanmayPaul1202&show_icons=true&theme=dark"
     alt="GitHub Stats"
   />
 
   <br />
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=TanmayPaul1202&layout=compact&theme=dark"
     alt="Top Languages"
   />
 </p>
@@ -75,5 +75,5 @@ I enjoy building digital experiences through clean code, thoughtful design, and 
 <hr />
 
 <p align="center">
-  <i>Still learning, still building, still failing forward.</i>
+  <i>Nice to See You!</i>
 </p>
