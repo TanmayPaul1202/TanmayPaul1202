@@ -59,11 +59,7 @@ I enjoy building digital experiences through clean code, thoughtful design, and 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=TanmayPaul1202&show_icons=true&theme=dark"
-    alt="GitHub Stats"
-  />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=TanmayPaul1202&show_icons=true&theme=dark"alt="GitHub Stats"/>
   <br />
 
   <img
