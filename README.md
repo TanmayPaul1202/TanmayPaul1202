@@ -92,7 +92,7 @@ through software engineering, design, and AI.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TanmayPaul1202&bg_color=0d1117&color=58a6ff&line=7c3aed&point=ffffff&area=true&hide_border=true"/>
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=TanmayPaul1202&theme=github-compact&hide_border=true&area=true)](https://github.com/TanmayPaul1202)
 
 </div>
 
