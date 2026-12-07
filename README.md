@@ -1,75 +1,121 @@
 
-# Hi, I'm Tanmay Paul 👋
+<div align="center">
 
-### Learner · Frontend Developer · Video Editor 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:7C3AED&height=220&section=header&text=Tanmay%20Paul&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Designer%20%E2%80%A2%20Creator&descAlignY=60"/>
 
-I enjoy building digital experiences through clean code, thoughtful design, and modern web technologies.
+<a href="https://github.com/DenverCoder1/readme-typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Aspiring+Full-Stack+Developer;Exploring+AI+%26+Generative+AI;UI%2FUX+%26+Creative+Technologist;Turning+Ideas+Into+Real+Products" alt="Typing SVG"/>
+</a>
 
-- 🔭 Currently working on **Kishan Sahay**
-- 🌱 Exploring full-stack development and UI/UX design
-- 💡 Interested in web development, product design, and collaboration
-- 📫 Reach me at **[tanmaypaul3690@@gmail.com]**
+<br/>
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tanmay-paul-639027246)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/tanmaypaulll)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tanmaypaulll)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanmaypaul3690@gmail.com)
 
-### Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/tanmay-paul-639027246)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/tanmaypaulll)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/tanmaypaulll)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:paultanmay265@gmail.com)
+</div>
 
 ---
 
-### Tech Stack
+## ⚡ About Me
 
-**Frontend**
+I'm a Computer Science Engineering student from India,
+passionate about building real-world digital products
+through software engineering, design, and AI.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-**Tools & Design**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-**UI/UX & Creative Tools**
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
-![Adobe After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+- 🎓 B.Tech Computer Science Engineering | 2028
+- 🚀 Building full-stack applications and SaaS products
+- 🤖 Exploring Artificial Intelligence & Generative AI
+- 🎨 Passionate about UI/UX, interactive web and video editing
+- 🌱 Learning something new every day
+- 🤝 Open to internships and meaningful collaborations
 
 ---
-## 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TanmayPaul1202&show_icons=true&theme=dark"alt="GitHub Stats"/>
-  <br />
+## 🚀 Featured Projects
 
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=TanmayPaul1202&layout=compact&theme=dark"
-    alt="Top Languages"
-  />
+| Project | Description |
+| :--- | :--- |
+| **SetuX** | Self-hosted SMS OTP gateway |
+| **Kishan Sahay** | Agricultural shop management platform |
+| **Harisumiran Gramya** | Organization management and ERP platform |
+| **Harisumiran Nadiad** | Digital temple website with integrated CMS |
+
+---
+
+## 💻 Technology Stack
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python,js,ts,html,css&theme=dark"/>
 </p>
 
-<hr />
+### Frontend & Backend
 
-<p align="center">
-  <i>Nice to See You!</i>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express&theme=dark"/>
 </p>
+
+### Database & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,firebase,prisma,vercel&theme=dark"/>
+</p>
+
+### Development & Creative Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps,ai,pr,ae&theme=dark"/>
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=TanmayPaul1202&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TanmayPaul1202&layout=compact&theme=github_dark&hide_border=true"/>
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=TanmayPaul1202&theme=github-dark-blue&hide_border=true"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TanmayPaul1202&bg_color=0d1117&color=58a6ff&line=7c3aed&point=ffffff&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TanmayPaul1202/TanmayPaul1202/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TanmayPaul1202/TanmayPaul1202/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/TanmayPaul1202/TanmayPaul1202/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+---
+
+<div align="center">
+
+### Let's Build Something Meaningful.
+
+*Always learning. Always building.*
+
+![Profile Views](https://komarev.com/ghpvc/?username=TanmayPaul1202&style=flat-square&color=2563EB&label=PROFILE+VIEWS)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:7C3AED&height=120&section=footer"/>
+
+</div>
