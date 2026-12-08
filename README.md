@@ -98,11 +98,9 @@ through software engineering, design, and AI.
 
 ## 📈 Contribution Activity
 
-<div align="center">
-
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=TanmayPaul1202&theme=github-compact&hide_border=true&area=true)](https://github.com/TanmayPaul1202)
-
-</div>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TanmayPaul1202&theme=github-dark&hide_border=true&area=true" alt="Contribution Graph" />
+</p>
 
 ---
 
