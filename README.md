@@ -88,12 +88,11 @@ through software engineering, design, and AI.
 
 ---
 
-## 📊 Most Used Languages
+<h2>📊 Most Used Languages</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TanmayPaul1202&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TanmayPaul1202&theme=tokyonight" alt="Top Languages" />
 </p>
-
 
 ---
 
